@@ -20,7 +20,6 @@ req = {
     "nonce": int(time.time() * 1000)
 }
 
-# First ensure the params are alphabetically sorted by key
 param_str = ""
 
 MAX_LEVEL = 3
