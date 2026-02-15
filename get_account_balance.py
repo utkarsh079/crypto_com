@@ -11,9 +11,11 @@ load_dotenv()
 # print(os.getenv("SECRET_KEY"))
 API_KEY = os.getenv("API_KEY")
 SECRET_KEY = os.getenv("SECRET_KEY")
+print(API_KEY)
+print(SECRET_KEY)
 
 req = {
-    "id": 14,
+    "id": 16,
     "method": "private/user-balance",
     "api_key": API_KEY,
     "params": {},
@@ -39,6 +41,7 @@ def params_to_str(obj, level):
                 return_str += params_to_str(subObj, level + 1)
         else:
             return_str += str(obj[key])
+    print(return_str)
     return return_str
 
 

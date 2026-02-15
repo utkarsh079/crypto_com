@@ -5,7 +5,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv('.config')
 method = "private/get-open-orders"
 
 # print(os.getenv("API_KEY"))
